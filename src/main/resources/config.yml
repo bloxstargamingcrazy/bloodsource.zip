@@ -1,0 +1,21 @@
+# Minimum bounty a killer gains per player kill
+# (a kill on a 0-bounty player still gives this much, so bounties can start)
+min-bounty-per-kill: 100
+
+# % of the victim's bounty taken from them and given to the killer.
+# 100 = victim loses it all, killer gains all of it.
+bounty-transfer-percent: 100
+
+# Coins the killer earns, as a % of the victim's bounty.
+# Example: victim has 750 bounty, 40% = 300 coins.
+coin-percent: 40
+
+# Extra coins for killing the player who last killed you (Revenge Contract)
+revenge-bonus: 50
+
+# Killing the same victim again within this many seconds gives
+# no bounty and no coins (stops kill farming)
+same-victim-cooldown-seconds: 600
+
+# Bounty milestones that get announced to the whole server
+milestones: [500, 1000, 2500, 5000, 10000]
